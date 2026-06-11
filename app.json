@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Voice Recorder Teleprompter",
+    "slug": "voice-recorder-teleprompter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "voicerecorderteleprompter",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "backgroundColor": "#121212"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.camis.voicerecorderteleprompter",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Precisamos do microfone para gravar a sua voz.",
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      }
+    },
+    "android": {
+      "package": "com.camis.voicerecorderteleprompter",
+      "permissions": [
+        "RECORD_AUDIO",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-av",
+        {
+          "microphonePermission": "Precisamos do microfone para gravar a sua voz."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Precisamos de acesso para salvar suas gravações.",
+          "savePhotosPermission": "Precisamos de acesso para salvar suas gravações.",
+          "isAccessMediaLocationEnabled": false
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
